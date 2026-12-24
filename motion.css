@@ -16,4 +16,13 @@
 #impact .stretchy:hover .stretch,#impact .stretchy:focus-visible .stretch,#impact .stretchy:focus-within .stretch{font-stretch:72%}
 /* Things sliding in from the side must not make the page scroll sideways */
 #projects{overflow-x:clip}
+/* Section breaks: a menu click lands exactly on the section's top edge, and every section has the same spacing */
+html{scroll-padding-top:4rem}
+#profile,#intelligence,#projects,#impact,#experience,#education,#contact{padding-top:var(--cut)}
+#profile,#intelligence,#projects,#impact,#education,#contact{padding-bottom:var(--cut)}
+:root{--cut:3.5rem}
+@media (min-width:40rem){:root{--cut:5rem}}
+/* Impact blocks line up with the page edge and are filled by the time they are fully on screen */
+#impact .hl{margin-inline-start:0}
+#impact .hl-sweep{animation-range:entry 0% entry 100%}
 @media print{.progress,.wipe,.dots{display:none}}
