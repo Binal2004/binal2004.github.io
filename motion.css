@@ -12,4 +12,8 @@
   .btn:hover svg{transform:translateY(3px)}
 }
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+/* Impact figures widen on hover, but never far enough to reach the text beside them */
+#impact .stretchy:hover .stretch,#impact .stretchy:focus-visible .stretch,#impact .stretchy:focus-within .stretch{font-stretch:72%}
+/* Things sliding in from the side must not make the page scroll sideways */
+#projects{overflow-x:clip}
 @media print{.progress,.wipe,.dots{display:none}}
